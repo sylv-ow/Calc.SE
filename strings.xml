@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calculator</string>
+    <string name="history">History</string>
+    <string name="history_title">History</string>
+    <string name="history_empty">No calculations yet.</string>
+    <string name="history_clear">Clear</string>
+    <string name="close">Close</string>
+    <string name="error_divide_zero">Cannot divide by zero</string>
+    <string name="error_invalid">Invalid expression</string>
+    <string name="error_generic">Error</string>
+</resources>

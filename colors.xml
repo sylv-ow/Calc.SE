@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#0E1014</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#8A91A0</color>
+
+    <color name="number_bg">#1C2027</color>
+    <color name="function_bg">#2A303A</color>
+    <color name="function_text">#7EE0C3</color>
+    <color name="operator_bg">#5B5FEF</color>
+    <color name="equals_bg">#2EC4B6</color>
+    <color name="equals_text">#0E1014</color>
+</resources>
